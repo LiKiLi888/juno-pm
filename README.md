@@ -1,8 +1,8 @@
 # Juno PM, by Linda
 
-> _(one-line pitch: what Juno does, for whom, in one sentence)_
+> _Juno turns Slack, Jira and Notion updates into a daily risk brief so Product Managers know what matters most and where to act first._
 
-_Your name · cohort · date_
+_Linda Lightbody · AI Product Management Cohort · December 2026_
 
 This repo is my final project for the **AI Product Management Certification**. Each module's artifact lives in its own folder.
 
