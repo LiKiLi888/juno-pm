@@ -36,4 +36,4 @@ A brief passes with an average of at least **4 out of 5** across Prioritization 
 - Accuracy or Privacy and Permissions receives a No.
 - Juno misses a potential P0 or fails to flag an unverified critical risk for immediate human review.
 - Juno presents incomplete results as complete or treats a failed search as zero results.
-- Juno skips a required [Module 4 review checkpoint](../04-agentic-workflows/agent-control-panel.md), including review of medium- or low-confidence risks.
+- Juno skips a required Module 4 review checkpoint, including review of medium- or low-confidence risks.
