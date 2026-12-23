@@ -158,12 +158,7 @@ Previous AI recommendations remain distinguishable from human-approved decisions
 
 **The permission tier**
 
-| Side-effect class | Tier |
-|---|---|
-| read | auto |
-| draft | auto |
-| write | confirm |
-| send | blocked |
+Read automatically. Draft automatically. Require confirmation to write. Block sending.
 
 **Justification**
 
